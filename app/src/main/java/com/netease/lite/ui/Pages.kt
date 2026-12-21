@@ -2391,7 +2391,7 @@ private fun AboutSettings(vm: AppViewModel, onBack: () -> Unit = {}) {
             ) {
                 // 仓库地址（用户 m05071 第③点）：点一下用浏览器打开。
                 SettingsLink("GitHub 仓库", "GitHub", {
-                    open("https://github.com/MaiMai0812/netease-lite-android")
+                    open("https://github.com/jiuqisir-hub/netease-lite")
                 })
                 SettingsLink(
                     "检查更新",

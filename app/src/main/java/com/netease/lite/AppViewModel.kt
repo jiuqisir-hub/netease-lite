@@ -337,7 +337,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     private suspend fun fetchLatestRelease(): UpdateInfo = withContext(Dispatchers.IO) {
         val req = Request.Builder()
-            .url("https://api.github.com/repos/MaiMai0812/netease-lite-android/releases/latest")
+            .url("https://api.github.com/repos/jiuqisir-hub/netease-lite/releases/latest")
             .header("User-Agent", Http.UA)
             .header("Accept", "application/vnd.github+json")
             .build()
@@ -347,7 +347,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             val j = JSONObject(text)
             val latest = j.optString("tag_name").replaceFirst(Regex("^v"), "")
             val url = j.optString("html_url").ifEmpty {
-                "https://github.com/MaiMai0812/netease-lite-android/releases/latest"
+                "https://github.com/jiuqisir-hub/netease-lite/releases/latest"
             }
             UpdateInfo(current = "", latest = latest, notes = j.optString("body"), url = url)
         }
