@@ -2,9 +2,11 @@
 
 Kotlin + Jetpack Compose 的 Android 客户端：一个 Activity + 一个前台播放服务。本仓库是独立维护的分支，并非上游原仓库。
 
-- 包名 `com.netease.lite`，`minSdk 26`（Android 8.0）/ `targetSdk 36`
-- 竖屏为主，手机 / 平板 / 折叠屏都适配
-- 仓库：<https://github.com/jiuqisir-hub/netease-lite>（设置 → 关于里点一下用浏览器打开）
+- **版本**：v1.0.0（`versionCode 1`）
+- **下载**：[GitHub Releases](https://github.com/jiuqisir-hub/netease-lite/releases)
+- **环境**：Android 8.0+（`minSdk 26`）/ `targetSdk 36`，手机 / 平板 / 折叠屏都适配
+- **包名**：`com.netease.lite`
+- **仓库**：<https://github.com/jiuqisir-hub/netease-lite>（设置 → 关于里点一下用浏览器打开）
 
 ## 功能
 
